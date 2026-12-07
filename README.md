@@ -86,7 +86,9 @@ swiftc -O tools/prepare.swift -o /tmp/prepare && /tmp/prepare "$PWD"
 
 ## Görseller hakkında
 
-Büyücü, domates ve sepet çizimleri bu projede yazılmadı; internetten bulunmuş el çizimleridir. Haklarını sahipleri saklıdır. Depoyu herkese açık yapmadan önce çizimlerin kullanım iznini kontrol et ya da `Art/` ve `Resources/` klasörlerini kendi çizimlerinle değiştir.
+Büyücü, domates ve sepet çizimleri bana ait değil; hepsini Pinterest'te buldum. Tüm hakları çizimlerin sahiplerine aittir. Bu proje ticari değildir, kişisel bir çalışmadır.
+
+**Çizimlerden biri sana aitse** lütfen bu depoda bir [issue aç](https://github.com/applejackdotcom/domates-buyucusu/issues/new), hemen yayından kaldırayım. Şimdiden özür dilerim. İstersen kaldırmak yerine adını ve bağlantını buraya eklerim.
 
 ---
 
@@ -136,4 +138,6 @@ Source layout, data locations and developer flags (`--render`, `--demo`, `--auto
 
 ## About the artwork
 
-The wizard, tomato and basket drawings were not created for this project; they are hand‑drawn images found online, and all rights belong to their owners. Before making this repository public, check the permissions for the artwork or replace `Art/` and `Resources/` with your own drawings.
+The wizard, tomato and basket drawings are not mine; I found them on Pinterest. All rights belong to their original artists. This is a personal, non‑commercial project.
+
+**If one of these drawings is yours,** please [open an issue](https://github.com/applejackdotcom/domates-buyucusu/issues/new) and I will take it down right away. I apologize in advance. If you prefer, I can credit you with your name and a link instead.
