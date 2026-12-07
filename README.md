@@ -2,6 +2,8 @@
 
 *[English below](#english)*
 
+> Bu sadece bir hobi çalışmasıdır. · *This is just a hobby project.*
+
 Masaüstünde dolaşan, el çizimi bir büyücü olan macOS pomodoro asistanı. Sen çalıştıkça büyücünün asasının ucunda bir domates büyür. Tur bitince büyücü domatesi alıp Dock'un üstünde duran günlük sepetine bırakır. Molada piposuyla uzanır, istersen görevlerini de tutar.
 
 ![Büyücünün hâlleri](docs/buyucu.png)
@@ -86,7 +88,7 @@ swiftc -O tools/prepare.swift -o /tmp/prepare && /tmp/prepare "$PWD"
 
 ## Görseller hakkında
 
-Büyücü, domates ve sepet çizimleri bana ait değil; hepsini Pinterest'te buldum. Tüm hakları çizimlerin sahiplerine aittir. Bu proje ticari değildir, kişisel bir çalışmadır.
+Büyücü, domates ve sepet çizimleri bana ait değil; hepsini Pinterest'te buldum. Tüm hakları çizimlerin sahiplerine aittir. Bu proje sadece bir hobi çalışmasıdır; ticari bir amacı yoktur.
 
 **Çizimlerden biri sana aitse** lütfen bu depoda bir [issue aç](https://github.com/applejackdotcom/domates-buyucusu/issues/new), hemen yayından kaldırayım. Şimdiden özür dilerim. İstersen kaldırmak yerine adını ve bağlantını buraya eklerim.
 
@@ -138,6 +140,6 @@ Source layout, data locations and developer flags (`--render`, `--demo`, `--auto
 
 ## About the artwork
 
-The wizard, tomato and basket drawings are not mine; I found them on Pinterest. All rights belong to their original artists. This is a personal, non‑commercial project.
+The wizard, tomato and basket drawings are not mine; I found them on Pinterest. All rights belong to their original artists. This is just a hobby project with no commercial purpose.
 
 **If one of these drawings is yours,** please [open an issue](https://github.com/applejackdotcom/domates-buyucusu/issues/new) and I will take it down right away. I apologize in advance. If you prefer, I can credit you with your name and a link instead.
