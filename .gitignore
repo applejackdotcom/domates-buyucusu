@@ -1,0 +1,13 @@
+# Derleme çıktısı
+build/
+
+# macOS
+.DS_Store
+
+# prepare.swift ara dosyası
+Resources/.sepet_tam.png
+
+# Xcode / SwiftPM (açılırsa)
+*.xcodeproj/xcuserdata/
+.swiftpm/
+.build/
